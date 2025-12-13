@@ -16,6 +16,5 @@ Pod::Spec.new do |s|
   s.swift_version = '5.0'
 
   s.source_files = 'MyFrameworkCocoa/**/*.{swift,h}'
-  s.resources    = 'MyFrameworkCocoa/Resources/**/*'
 end
 
