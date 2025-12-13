@@ -8,7 +8,7 @@ Pod::Spec.new do |s|
   s.author           = { 'Tu Nombre' => 'ronaldov_zelada@hotmail.com' }
 
   s.source           = {
-    :git => 'git@github.com:TU_USUARIO/MyFrameworkCocoa.git',
+    :git => 'git@github.com:ronaldovzelada-maker/MyFrameworkCocoa.git',
     :tag => s.version.to_s
   }
 
