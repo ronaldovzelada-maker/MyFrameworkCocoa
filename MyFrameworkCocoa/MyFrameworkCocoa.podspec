@@ -3,7 +3,7 @@ Pod::Spec.new do |s|
   s.version          = '0.1.0'
   s.summary          = 'Framework reusable para iOS.'
   s.description      = 'Framework con utilidades y lógica reusable.'
-  s.homepage         = 'https://github.com/TU_USUARIO/MyFrameworkCocoa'
+  s.homepage         = 'https://github.com/ronaldovzelada-maker/MyFrameworkCocoa'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Tu Nombre' => 'ronaldov_zelada@hotmail.com' }
 
