@@ -6,13 +6,8 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		E62E71432EED20B400E131D1 /* MiFramework.podspec in Resources */ = {isa = PBXBuildFile; fileRef = E62E71422EED20B400E131D1 /* MiFramework.podspec */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
 		E62E712D2EECD7CA00E131D1 /* MyFrameworkCocoa.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MyFrameworkCocoa.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		E62E71422EED20B400E131D1 /* MiFramework.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = MiFramework.podspec; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -50,7 +45,6 @@
 		E62E71232EECD7CA00E131D1 = {
 			isa = PBXGroup;
 			children = (
-				E62E71422EED20B400E131D1 /* MiFramework.podspec */,
 				E62E712F2EECD7CA00E131D1 /* MyFrameworkCocoa */,
 				E62E712E2EECD7CA00E131D1 /* Products */,
 			);
@@ -138,7 +132,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E62E71432EED20B400E131D1 /* MiFramework.podspec in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
