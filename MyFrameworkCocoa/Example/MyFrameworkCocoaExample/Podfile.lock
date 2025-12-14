@@ -1,0 +1,16 @@
+PODS:
+  - MyFrameworkCocoa (0.1.0)
+
+DEPENDENCIES:
+  - MyFrameworkCocoa (from `../../`)
+
+EXTERNAL SOURCES:
+  MyFrameworkCocoa:
+    :path: "../../"
+
+SPEC CHECKSUMS:
+  MyFrameworkCocoa: 91ad0e9620ed4899ecafca2d4258e0d03c5675db
+
+PODFILE CHECKSUM: e17f97de885234d49e8999c9821ec4ed75615d6d
+
+COCOAPODS: 1.15.2

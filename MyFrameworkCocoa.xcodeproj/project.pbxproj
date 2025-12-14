@@ -8,6 +8,10 @@
 
 /* Begin PBXFileReference section */
 		E62E712D2EECD7CA00E131D1 /* MyFrameworkCocoa.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MyFrameworkCocoa.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E62E72272EEE30C300E131D1 /* MyFrameworkCocoaExample.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = MyFrameworkCocoaExample.xcodeproj; sourceTree = "<group>"; };
+		E67B83802EEE328C008238FB /* MyFrameworkCocoaExample.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = MyFrameworkCocoaExample.xcodeproj; sourceTree = "<group>"; };
+		E67B83B12EEE332C008238FB /* MyFrameworkCocoaExample.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = MyFrameworkCocoaExample.xcodeproj; sourceTree = "<group>"; };
+		E67B83E62EEE33CD008238FB /* Pods.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Pods.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -54,6 +58,34 @@
 			isa = PBXGroup;
 			children = (
 				E62E712D2EECD7CA00E131D1 /* MyFrameworkCocoa.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E62E72292EEE30C300E131D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E67B83822EEE328C008238FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E67B83BA2EEE332C008238FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E67B83E72EEE33CD008238FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -120,6 +152,24 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E62E712E2EECD7CA00E131D1 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = E62E72292EEE30C300E131D1 /* Products */;
+					ProjectRef = E62E72272EEE30C300E131D1 /* MyFrameworkCocoaExample.xcodeproj */;
+				},
+				{
+					ProductGroup = E67B83822EEE328C008238FB /* Products */;
+					ProjectRef = E67B83802EEE328C008238FB /* MyFrameworkCocoaExample.xcodeproj */;
+				},
+				{
+					ProductGroup = E67B83BA2EEE332C008238FB /* Products */;
+					ProjectRef = E67B83B12EEE332C008238FB /* MyFrameworkCocoaExample.xcodeproj */;
+				},
+				{
+					ProductGroup = E67B83E72EEE33CD008238FB /* Products */;
+					ProjectRef = E67B83E62EEE33CD008238FB /* Pods.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				E62E712C2EECD7CA00E131D1 /* MyFrameworkCocoa */,

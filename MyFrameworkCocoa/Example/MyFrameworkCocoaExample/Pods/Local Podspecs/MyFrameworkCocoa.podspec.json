@@ -1,0 +1,24 @@
+{
+  "name": "MyFrameworkCocoa",
+  "version": "0.1.0",
+  "summary": "Framework reusable para iOS.",
+  "description": "Framework con utilidades y lógica reusable.",
+  "homepage": "https://github.com/ronaldovzelada-maker/MyFrameworkCocoa",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Tu Nombre": "ronaldov_zelada@hotmail.com"
+  },
+  "source": {
+    "git": "git@github.com:ronaldovzelada-maker/MyFrameworkCocoa.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "14.0"
+  },
+  "swift_versions": "5.0",
+  "source_files": "MyFrameworkCocoa/**/*.{swift,h}",
+  "swift_version": "5.0"
+}
